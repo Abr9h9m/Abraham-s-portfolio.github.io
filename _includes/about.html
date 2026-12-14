@@ -1,9 +1,20 @@
 <style>
-  #about { font-family: Georgia, 'Times New Roman', serif; font-size: 1.125rem; font-weight: 400; line-height: 1.6; }
+  #about {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(16px, 14px + 0.45vw, 19px);
+    font-weight: 400;
+    line-height: 1.65;
+  }
   #about :is(h2, h3, p, ul, li, strong) { font: inherit; }
-  #about :is(h2, h3) { margin: 1.5em 0 0.5em; letter-spacing: normal; text-transform: none; }
-  #about p { margin: 0 0 1em; }
-  #about ul { width: fit-content; max-width: 100%; margin: 0 auto 1em; padding-inline-start: 1.5em; text-align: left; }
+  #about :is(h2, h3) {
+    margin: 1.5em 0 0.5em;
+    font-weight: 700;
+    letter-spacing: normal;
+    text-transform: none;
+  }
+  #about strong { font-weight: 700; }
+  #about :is(p, ul) { max-width: 68ch; margin: 0 auto 1em; }
+  #about ul { width: fit-content; padding-inline-start: 1.5em; text-align: left; }
   #about li + li { margin-top: 0.35em; }
 </style>
 
